@@ -1,0 +1,8 @@
+
+SELECT COUNT(*) FROM employee1;
+
+
+SELECT COUNT(1) FROM employee1;
+
+SELECT COUNT(MANAGER_ID) FROM employee1;
+GIT INIT
